@@ -8,7 +8,7 @@ export function Credentials(){
       const index = `${String(i+1).padStart(2,'0')} / ${String(certifications.length).padStart(2,'0')}`;
       return <article className="cert-card" key={cert.name}>
         <a className="cert-image" href={cert.pdf} target="_blank" rel="noopener noreferrer" aria-label={`Preview original ${cert.name} PDF (opens in new tab)`}><img src={cert.preview} alt={`Preview of ${cert.name} certificate`} loading="lazy" decoding="async" width="800" height="350"/><span className="cert-index">{index}</span></a>
-        <div className="cert-content"><span className="cert-track">{cert.track}</span><h2>{cert.name}</h2><p>Awarded <time dateTime={cert.dateISO}>{cert.date}</time></p>
+        <div className="cert-content"><span className="cert-track">{cert.track}</span><h2>{cert.name}</h2>
           <a className="cert-link" href={cert.pdf} target="_blank" rel="noopener noreferrer" aria-label={`View original ${cert.name} certificate PDF (opens in new tab)`}>View original certificate <span>↗</span></a>
         </div>
       </article>;
