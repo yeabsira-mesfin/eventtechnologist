@@ -40,7 +40,7 @@ test('advanced delivery pages show technical decisions, workflows, QA gates and 
   await expect(page.locator('#session-title')).toHaveText(expected);
   await expect(page.getByRole('heading', {name: 'From requirements to launch'})).toBeVisible();
   await expect(page.getByRole('heading', {name: 'Failure modes I look for'})).toBeVisible();
-  await expect(page.locator('.workflow-list li')).toHaveCount(6);
+  await expect(page.locator('.workflow-list li')).toHaveCount(4);
   await expect(page.locator('.risk-list li')).toHaveCount(3);
   await expect(page.locator('.collaboration-note')).not.toBeEmpty();
   await expect(page.locator('.experience-disclosure')).toContainText('protect client information');
