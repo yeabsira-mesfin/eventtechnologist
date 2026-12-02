@@ -32,4 +32,5 @@ To test an existing server, set `BASE_URL` to its URL; Playwright then skips sta
 
 Edit `src/content.ts` for career information. Client companies were supported through MMCY, not direct employers. Individual career-stage dates and unverified client-specific work must not be invented. The portfolio contains no registration simulator or backend.
 
-Original certificate PDFs and WebP previews are retained in `public/`. `public/certificates/SHA256SUMS` verifies byte-for-byte preservation. The PDFs display “Yeabsira Mefin”; the correct name is Yeabsira Mesfin. This discrepancy is documented on the credentials page. Certificates were awarded November 2, 2026.
+Original certificate PDFs and WebP previews are retained in `public/`. `public/certificates/SHA256SUMS` verifies byte-for-byte preservation. The six certificates were awarded November 2, November 25 and December 1, 2026. The Account Administrator PDF displays Yeabsira Mesfin; the other original PDFs display “Yeabsira Mefin.” This discrepancy is documented on the credentials page.
+

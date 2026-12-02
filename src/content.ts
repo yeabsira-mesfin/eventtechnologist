@@ -85,6 +85,22 @@ export const certifications = [
     preview: '/previews/cvent-account-administrator.webp',
     pdf: '/certificates/cvent-account-administrator.pdf',
   },
+  {
+    name: 'Cvent System Administrator',
+    track: 'SYSTEM ADMINISTRATION',
+    date: 'Dec 01, 2026',
+    dateISO: '2026-12-01',
+    preview: '/previews/cvent-system-administrator.webp',
+    pdf: '/certificates/cvent-system-administrator.pdf',
+  },
+  {
+    name: 'Cvent Passkey for Event Organizers',
+    track: 'PASSKEY FOR EVENT ORGANIZERS',
+    date: 'Dec 01, 2026',
+    dateISO: '2026-12-01',
+    preview: '/previews/cvent-passkey-event-organizer.webp',
+    pdf: '/certificates/cvent-passkey-event-organizer.pdf',
+  },
 ];
 
 export const progression = ['Intern', 'Junior Cvent Developer', 'Cvent Developer', 'Account Manager', 'Client Success Advisor', 'Team Lead'];
@@ -255,3 +271,4 @@ export const careerStages = [
     link: '/sessions/04',
   },
 ];
+

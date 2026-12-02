@@ -44,3 +44,12 @@
 .phone-nav button{overflow-wrap:anywhere}
 @media(max-width:950px){.tech-brief-body{grid-template-columns:1fr}.brief-panel + .brief-panel{border-left:0;border-top:1px solid var(--line)}}
 @media(max-width:560px){.tech-brief{margin-top:24px}.tech-brief-intro,.brief-panel,.collaboration-note{padding:18px}.session-detail .tech-brief h3{font-size:16px}.workflow-list p,.risk-list li{font-size:11px}.tech-brief-intro p,.collaboration-note p{font-size:12px}.session-detail .evidence{flex-direction:column;gap:7px}.evidence>div{min-width:0}.evidence span{max-width:none}.career-stages{scrollbar-width:thin}.phone-nav button{line-height:1.3}}
+
+/* Use one consistent card layout for every credential. */
+.cert-card{display:flex;flex-direction:column}
+.cert-image{aspect-ratio:950 / 280;display:flex;align-items:center;justify-content:center}
+.cert-image img{width:100%;height:100%;object-fit:contain}
+.cert-content{display:flex;flex-direction:column;flex:1}
+.cert-content h2{min-height:2.7em}
+.cert-content .cert-link{margin-top:auto;padding-top:18px}
+.cert-content>p{margin-bottom:24px}

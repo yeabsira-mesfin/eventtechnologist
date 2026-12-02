@@ -13,6 +13,8 @@ const certs = [
   'cvent-event-management-advanced',
   'cvent-attendee-hub',
   'cvent-account-administrator',
+  'cvent-system-administrator',
+  'cvent-passkey-event-organizer',
 ];
 
 test('the original PDF certificates are present and unchanged', () => {
@@ -104,3 +106,4 @@ test('advanced delivery content shows real configuration, QA and honest planner 
  assert.ok(navigation.includes('onOutsidePointer'));
  assert.ok(navigation.includes('matchMedia'));
 });
+
